@@ -1,0 +1,33 @@
+2026-05-01 16:44:36  INFO      trading_bot  —  Logging initialised — file: logs\trading_bot.log  verbose: False
+2026-05-01 16:44:36  DEBUG     trading_bot.cli  —  CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'price': None, 'stop_price': None}
+2026-05-01 16:44:36  INFO      trading_bot.orders  —  Validating order: symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None
+2026-05-01 16:44:36  INFO      trading_bot.client  —  POST /fapi/v1/order  payload={'SYMBOL': 'BTCUSDT', 'SIDE': 'BUY', 'TYPE': 'MARKET', 'QUANTITY': '0.01', 'timestamp': 1777634076321, 'recvWindow': 5000}
+2026-05-01 16:44:37  DEBUG     trading_bot.client  —  HTTP 401  ←  https://testnet.binancefuture.com/fapi/v1/order
+2026-05-01 16:44:37  ERROR     trading_bot.client  —  Binance API error  code=-2015  msg=Invalid API-key, IP, or permissions for action
+2026-05-01 16:44:37  ERROR     trading_bot.orders  —  Order failed: Binance error -2015: Invalid API-key, IP, or permissions for action
+2026-05-01 20:15:39  INFO      trading_bot  —  Logging initialised — file: logs\trading_bot.log  verbose: False
+2026-05-01 20:15:39  DEBUG     trading_bot.cli  —  CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'price': None, 'stop_price': None}
+2026-05-01 20:19:07  INFO      trading_bot  —  Logging initialised — file: logs\trading_bot.log  verbose: False
+2026-05-01 20:19:07  DEBUG     trading_bot.cli  —  CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'price': None, 'stop_price': None}
+2026-05-01 20:27:24  INFO      trading_bot  —  Logging initialised — file: logs\trading_bot.log  verbose: False
+2026-05-01 20:27:24  DEBUG     trading_bot.cli  —  CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'price': None, 'stop_price': None}
+2026-05-01 20:30:57  INFO      trading_bot  —  Logging initialised — file: logs\trading_bot.log  verbose: False
+2026-05-01 20:30:57  DEBUG     trading_bot.cli  —  CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'price': None, 'stop_price': None}
+2026-05-01 20:30:57  INFO      trading_bot.orders  —  Validating order: symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None
+2026-05-01 20:30:57  INFO      trading_bot.client  —  POST /fapi/v1/order  payload={'SYMBOL': 'BTCUSDT', 'SIDE': 'BUY', 'TYPE': 'MARKET', 'QUANTITY': '0.01', 'timestamp': 1777647657889, 'recvWindow': 5000}
+2026-05-01 20:30:58  DEBUG     trading_bot.client  —  HTTP 200  ←  https://testnet.binancefuture.com/fapi/v1/order
+2026-05-01 20:30:58  INFO      trading_bot.client  —  Order response: {'orderId': 13096806122, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'zImes6BPCm0qxLvlFfU97O', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777647659413}
+2026-05-01 20:32:13  INFO      trading_bot  —  Logging initialised — file: logs\trading_bot.log  verbose: False
+2026-05-01 20:32:13  DEBUG     trading_bot.cli  —  CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 95000.0, 'stop_price': None}
+2026-05-01 20:32:13  INFO      trading_bot.orders  —  Validating order: symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=95000.0
+2026-05-01 20:32:13  INFO      trading_bot.client  —  POST /fapi/v1/order  payload={'SYMBOL': 'BTCUSDT', 'SIDE': 'SELL', 'TYPE': 'LIMIT', 'QUANTITY': '0.01', 'PRICE': '95000.0', 'TIMEINFORCE': 'GTC', 'timestamp': 1777647733773, 'recvWindow': 5000}
+2026-05-01 20:32:14  DEBUG     trading_bot.client  —  HTTP 200  ←  https://testnet.binancefuture.com/fapi/v1/order
+2026-05-01 20:32:14  INFO      trading_bot.client  —  Order response: {'orderId': 13096809604, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'nxvZlVpgZolXSkWbBLtK77', 'price': '95000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777647735198}
+2026-05-01 20:34:43  INFO      trading_bot  —  Logging initialised — file: logs\trading_bot.log  verbose: False
+2026-05-01 20:34:43  DEBUG     trading_bot.cli  —  CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'price': None, 'stop_price': 90000.0}
+2026-05-01 20:34:43  INFO      trading_bot.orders  —  Validating order: symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01 price=None
+2026-05-01 20:34:43  ERROR     trading_bot.cli  —  Validation error: Price is required for STOP_MARKET orders.
+2026-05-01 20:34:48  INFO      trading_bot  —  Logging initialised — file: logs\trading_bot.log  verbose: False
+2026-05-01 20:34:48  DEBUG     trading_bot.cli  —  CLI args: {'verbose': False, 'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'price': None, 'stop_price': 90000.0}
+2026-05-01 20:34:48  INFO      trading_bot.orders  —  Validating order: symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01 price=None
+2026-05-01 20:34:48  ERROR     trading_bot.cli  —  Validation error: Price is required for STOP_MARKET orders.
